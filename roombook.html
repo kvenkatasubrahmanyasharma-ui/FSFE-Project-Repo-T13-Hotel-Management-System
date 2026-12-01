@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>RadhaRaman Cottages Room Booking</title>
+        <style>
+            .grid{
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+                background-color: white;
+            }
+            .buttons{
+                text-align: center;
+            }
+            .rflex{
+                display: flex;
+                gap: 30px;
+                background-color: white;
+            }
+            body{
+                background-color: ivory;
+            }
+            .item{
+                background-color: aqua;
+            }
+            h1{
+                background-color: skyblue;
+            }
+        </style>
+    </head>
+    <body>
+        <form>
+        <h1 align="center">Let's Get You Get A Room</h1><hr>
+        <label for="username">Enter Details of all Recidents:</label><br>
+        <div class = "grid">
+        <p>First Preson:</p>
+        <input type="text" id="username" name="username" placeholder="Enter Name" required>
+        <input type="text" id="age" name="age" placeholder="Enter Age" required>
+        <input type="tel" id="phn" name="phn" placeholder="Enter Contact.No" required>
+        <p>Second Person:</p>
+        <input type="text" id="username" name="username" placeholder="Enter Name">
+        <input type="text" id="age" name="age" placeholder="Enter Age">
+        <p></p>
+        <p>Third Person:</p>
+        <input type="text" id="username" name="username" placeholder="Enter Name">
+        <input type="text" id="age" name="age" placeholder="Enter Age">
+        <p></p>
+        <p>Fourth Person:</p>
+        <input type="text" id="username" name="username" placeholder="Enter Name">
+        <input type="text" id="age" name="age" placeholder="Enter Age">
+        </div><hr>
+        <label for="start-date">Enter Check In Date: </label><br>
+        <input type="date" id="cid" name="start-cid" required><br><br>
+        <label for="start-date">Enter Check Out Date: </label><br>
+        <input type="date" id="cod" name="start-cod" required><hr>
+        
+        <p>Select Room Type You Want:</p>
+
+        <div class="rflex">
+            <div class="item">
+                <img src="aircon.jpg" height="100px"><br>
+                <input type="radio" id="nac" name="rt" value="nac" required>
+                <label for="email">Air Condidtoned (A.C)</label>
+            </div>
+            <div class="item">
+                <img src="celing fan.webp" height="100px"><br>
+                <input type="radio" id="ac" name="rt" value="ac">
+                <label for="phone">Non Air Condidtoned (Non A.C)</label>
+            </div>
+        </div>
+        <br><hr>
+        <div class="buttons">
+            <input type="reset">
+            <input type="submit">
+        </div>
+        </form>
+    </body>
+</html>
