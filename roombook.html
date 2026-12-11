@@ -38,15 +38,15 @@
         <input type="tel" id="phn" name="phn" placeholder="Enter Contact.No" required>
         <p>Second Person:</p>
         <input type="text" id="pton" name="username" placeholder="Enter Name">
-        <input type="number" id="ptoa" name="age" placeholder="Enter Age">
+        <input type="number" id="ptoa" name="age" placeholder="Enter Age" value="0">
         <p></p>
         <p>Third Person:</p>
         <input type="text" id="pthn" name="username" placeholder="Enter Name">
-        <input type="number" id="ptha" name="age" placeholder="Enter Age">
+        <input type="number" id="ptha" name="age" placeholder="Enter Age" value="0">
         <p></p>
         <p>Fourth Person:</p>
         <input type="text" id="pfn" name="username" placeholder="Enter Name">
-        <input type="number" id="pfa" name="age" placeholder="Enter Age">
+        <input type="number" id="pfa" name="age" placeholder="Enter Age" value="0">
         </div><hr>
         <label for="start-date">Enter Check In Date: </label><br>
         <input type="date" id="cid" name="start-cid" required><br><br>
@@ -63,15 +63,38 @@
             </div>
             <div class="item">
                 <img src="celing fan.webp" height="100px" alt="Non AC Room Photo"><br>
-                <input type="radio" id="ac" name="rt" value="ac">
+                <input type="radio" id="nac" name="rt" value="ac">
                 <label for="phone">Non Air Condidtoned (Non A.C)</label>
             </div>
         </div>
         <br><hr>
         <div class="buttons">
             <input type="reset">
-            <input type="submit">
+            <button type="submit">Submit</button>
         </div>
         </form>
+        <script>
+            document.getElementById("bookingForm").addEventListener("submit", function(event) {
+                event.preventDefault();
+                let a1 = document.getElementById("poa");
+                let a2 = document.getElementById("ptoa");
+                let a3 = document.getElementById("ptha");
+                let a4 = document.getElementById("pfa");
+                if(!(a1>17||a2>17||a3>17||a4>17)){
+                    alert("Atleast One person must be 18 or above");
+                }
+                let checkin = new Date(document.getElementById("checkin").value);
+                let checkout = new Date(document.getElementById("checkout").value);
+                if (checkout <= checkin) {
+                    alert("Check-out date must be after check-in date!");
+                    return;
+                }
+                let difference = checkout - checkin;
+                let days = difference / (1000 * 60 * 60 * 24);
+                let ana = document.getElementById(nac); 
+                localStorage.setItem("day",days);
+                localStorage.setItem("ac",ana);
+            });            
+        </script>
     </body>
 </html>
