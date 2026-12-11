@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Price Page</title>
+    </head>
+    <body>
+        <p>Number of days Staying : <span id="d"></span></p>
+        <script>
+            let days = localStorage.getItem("day");
+            let nan = localStorage.getItem("ac");
+            let price = 0;
+            if(nan=="nac"){
+                price += days*500;
+            }
+            else{
+                price += days*750;
+            }
+            document.getElementById("d").textContent = days;
+        </script>
+    </body>
+</html>
