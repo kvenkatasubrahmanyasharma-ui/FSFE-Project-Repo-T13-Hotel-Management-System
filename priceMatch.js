@@ -28,4 +28,4 @@ if(ana == "ac"){
 else{
     price = 500;
 }
-document.getElementById("d").innerHTML=days;
+document.getElementById("d").innerHTML=day;
