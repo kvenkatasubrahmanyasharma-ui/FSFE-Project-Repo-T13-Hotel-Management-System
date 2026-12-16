@@ -16,20 +16,16 @@ if(submitted){
         }   
         let difference = checkout - checkin;
         let days = difference / (1000 * 60 * 60 * 24);
-        let ana = document.getElementById(nac); 
+        let ana = document.getElementById("nan"); 
         localStorage.setItem("day",days);
         localStorage.setItem("ac",ana);
     });
 }
 let price = 0;
-if(nac=="ac"){
+if(ana == "ac"){
     price = 750;
 }
 else{
     price = 500;
 }
-const day = document.getElementById("d");
-if(day){
-    const nights = localStorage.getItem("days");
-    d.textContent = nights;
-}
+document.getElementById("d").innerHTML=days;
