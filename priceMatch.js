@@ -21,3 +21,15 @@ if(submitted){
         localStorage.setItem("ac",ana);
     });
 }
+let price = 0;
+if(nac=="ac"){
+    price = 750;
+}
+else{
+    price = 500;
+}
+const day = document.getElementById("d");
+if(day){
+    const nights = localStorage.getItem("days");
+    d.textContent = nights;
+}
