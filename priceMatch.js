@@ -31,3 +31,4 @@ if (submitted) {
     document.getElementById("d").innerHTML = days;
   });
 }
+
