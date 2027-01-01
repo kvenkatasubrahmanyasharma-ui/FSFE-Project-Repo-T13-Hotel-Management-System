@@ -28,7 +28,7 @@ if (submitted) {
     localStorage.setItem("ac", ana);
 
     let price = ana === "ac" ? 750 : 500;
-    document.getElementById("d").innerHTML = days;
+    document.getElementById("d").textContent = days;
   });
 }
 
